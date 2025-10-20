@@ -11,7 +11,6 @@ public class MetierImpl implements IMetier {
 
 
     @Autowired
-    @Qualifier("dao2")
     private IDao dao;
 
     @Override
@@ -24,4 +23,7 @@ public class MetierImpl implements IMetier {
     public void setDao(IDao dao) {
         this.dao = dao;
     }
+
+
+
 }
